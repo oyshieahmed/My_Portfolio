@@ -1,0 +1,465 @@
+
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FAF8F5;
+    color: #393541;
+    line-height: 1.7;
+}
+
+/* =========================
+   HEADER AND NAVIGATION
+========================= */
+
+header {
+    background-color: #FFFFFF;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    color: #9B879F;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #393541;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #9B879F;
+}
+
+/* =========================
+   COMMON CONTAINER
+========================= */
+
+.container {
+    width: 84%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* =========================
+   HOME PAGE
+========================= */
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 80px 8%;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #393541;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #9B879F;
+}
+
+.hero p {
+    max-width: 600px;
+    font-size: 18px;
+    color: #77717D;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+    display: inline-block;
+    background-color: #9B879F;
+    color: #FFFFFF;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #7F6C85;
+}
+
+/* =========================
+   GENERAL PAGE SECTIONS
+========================= */
+
+section {
+    padding: 60px 8%;
+}
+
+section h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #393541;
+}
+
+section h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #393541;
+}
+
+section p {
+    color: #77717D;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   ABOUT PAGE
+========================= */
+
+.about-content {
+    background-color: #FFFFFF;
+    padding: 35px;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* =========================
+   SKILLS PAGE
+========================= */
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.skill {
+    background-color: #EAE4ED;
+    color: #393541;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+/* =========================
+   PROJECTS PAGE
+========================= */
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.project-card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #EAE4ED;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+.project-card h2 {
+    color: #9B879F;
+}
+
+.project-card p {
+    color: #77717D;
+}
+
+/* =========================
+   CONTACT PAGE
+========================= */
+
+.contact-section {
+    text-align: center;
+    min-height: 65vh;
+}
+
+.contact-section h1 {
+    color: #393541;
+    margin-bottom: 15px;
+}
+
+.contact-section > p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+
+.contact-card {
+    background-color: #EAE4ED;
+    padding: 35px;
+    border-radius: 15px;
+    max-width: 550px;
+    margin: 30px auto;
+    color: #393541;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.contact-card p {
+    color: #393541;
+    margin-bottom: 15px;
+}
+
+.contact-card a {
+    color: #8B718F;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #EAE4ED;
+    color: #393541;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 60vh;
+        padding: 60px 8%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section h1 {
+        font-size: 30px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 90%;
+    }
+}
+
+/* NAVIGATION FIX */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: #FFFFFF;
+}
+
+header nav ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header nav ul li {
+    list-style: none;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #393541;
+}
+
+header nav ul li a:hover {
+    color: #9B879F;
+}
+
+/* =====================================
+   CONTACT PAGE - COMPLETE STYLING
+===================================== */
+
+.section.contact {
+    background-color: #FAF8F5;
+    padding: 60px 8%;
+    min-height: 65vh;
+    color: #393541;
+}
+
+/* Small section label */
+
+.section.contact .section-label {
+    color: #9B879F;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+/* Main heading */
+
+.section.contact h1 {
+    color: #393541;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* Description */
+
+.section.contact > p {
+    color: #77717D;
+    font-size: 16px;
+    margin-bottom: 25px;
+    max-width: 650px;
+}
+
+/* Contact card */
+
+.section.contact .contact-card {
+    background-color: #FFFFFF;
+    border: 1px solid #EAE4ED;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 600px;
+    margin-top: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+/* Email and GitHub headings */
+
+.section.contact .contact-card h2 {
+    color: #9B879F;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+/* Email and description text */
+
+.section.contact .contact-card p {
+    color: #77717D;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+
+.section.contact .btn {
+    display: inline-block;
+    background-color: #9B879F;
+    color: #FFFFFF;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+
+.section.contact .btn:hover {
+    background-color: #7F6C85;
+    transform: translateY(-2px);
+}
+
+/* Other links */
+
+.section.contact .contact-card a:not(.btn) {
+    color: #9B879F;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.section.contact .contact-card a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 768px) {
+
+    .section.contact {
+        padding: 40px 6%;
+    }
+
+    .section.contact h1 {
+        font-size: 30px;
+    }
+
+    .section.contact .contact-card {
+        padding: 22px;
+        width: 100%;
+    }
+}
